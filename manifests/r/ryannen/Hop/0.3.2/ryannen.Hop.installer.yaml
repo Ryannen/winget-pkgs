@@ -1,0 +1,11 @@
+PackageIdentifier: ryannen.Hop
+PackageVersion: 0.3.2
+InstallerType: portable
+Commands:
+- hop
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/ryannen/hop-audio/releases/download/v0.3.2/Hop.exe
+  InstallerSha256: 3F244EF1BB1977F5425629E360D78F26E7F308E4552F3C18A8D7F80B77BF3CAB
+ManifestType: installer
+ManifestVersion: 1.6.0
