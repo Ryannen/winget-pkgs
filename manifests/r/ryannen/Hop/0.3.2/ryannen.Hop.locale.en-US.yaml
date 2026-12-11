@@ -1,0 +1,20 @@
+PackageIdentifier: ryannen.Hop
+PackageVersion: 0.3.2
+PackageLocale: en-US
+Publisher: ryannen
+PublisherUrl: https://github.com/ryannen
+PackageName: Hop
+PackageUrl: https://github.com/ryannen/hop-audio
+License: GPL-3.0
+LicenseUrl: https://github.com/ryannen/hop-audio/blob/main/LICENSE
+ShortDescription: Your AirPods follow your hands between your Windows PC and your iPhone or iPad.
+Description: Hop keeps your AirPods connected to your PC, switches the sound and the microphone, shows the batteries, and lets the AirPods go when you pick up your iPhone or iPad.
+Tags:
+- airpods
+- bluetooth
+- audio
+- headphones
+- iphone
+ReleaseNotesUrl: https://github.com/ryannen/hop-audio/releases/tag/v0.3.2
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
